@@ -1193,20 +1193,21 @@ The following proposition is extremely useful:
 \end{proposition}
 
 \begin{proof}
-	Extend $u_1,\dots,u_n$ to a basis of $U$. For each $i$, let $f_i\colon U\to K$ be the linear map satisfying 
+	Extend $u_1,\dots,u_n$ to a basis of $U$. For each $i\in\{1,\dots,n\}$, let $f_i\colon U\to K$ be the linear map satisfying 
 	\[
 	f_i(u_j)=\delta_{ij}=\begin{cases}
 	1 & \text{if $i=j$},\\
 	0 & \text{otherwise},
 	\end{cases}
 	\]
+	for $j\in\{1,\dots,n\}$, 
 	and vanishing on the additional basis vectors. 
-	Since the map 
+	Since each map 
  	\[
  	U\times V\to V,\quad (u,v)\mapsto f_i(u)v,
  	\]
  	is bilinear, there exists 
-	a linear map 
+	a linear map  
 	$\alpha_i\colon U\otimes V\to V$ such that $\alpha_i(u\otimes
 	v)=f_i(u)v$. Thus
 	\[
