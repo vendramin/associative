@@ -1681,6 +1681,51 @@ every idempotent of $R/J(R)$ can be lifted to $R$.
     that $R$ is semilocal if and only if $R$ has finitely many maximal ideals. 
 \end{bonus}
 
+\section{Fermat's last theorem for finite rings}
+
+% Check this!
+
+\begin{theorem}
+    \index{Fermat's last theorem for finite rings}
+    Let $R$ be a non-zero finite unitary ring.
+    The following statements are equivalent.
+    \begin{enumerate}
+        \item $R$ is not a division ring.
+        \item For every $n\geq1$, there exist
+        $x,y,z\in R\setminus\{0\}$ such that
+        \[
+            x^n+y^n=z^n.
+        \]
+    \end{enumerate}
+\end{theorem}
+
+\begin{proof}
+    Assume first that $R$ is a division ring and let
+    $n=|R|-1$. By Lagrange's theorem, $x^n=1$
+    for all $x\in R\setminus\{0\}$. Thus the equation
+    has no solution, since $1+1\ne1$.
+
+    Conversely, assume that $R$ is not a division ring.
+    If $R$ contains a non-trivial idempotent $e$, then
+    \[
+        e^n+(1-e)^n=e+(1-e)=1=1^n
+    \]
+    for all $n\geq1$.
+
+    Otherwise, since $R$ is left artinian,
+    Theorem~\ref{thm:local_idempotent} implies that
+    $R$ is local. By Theorem~\ref{thm:local},
+    $J(R)\ne\{0\}$, as $R$ is not a division ring.
+    Since $J(R)$ is nil, there exists a non-zero
+    element $a\in J(R)$ such that $a^2=0$
+    (take the last non-zero power of any non-zero
+    element of $J(R)$).
+
+    For $n=1$, take $x=a$, $y=1$ and $z=1+a$,
+    which is a unit. For $n\geq2$, take
+    $x=a$ and $y=z=1$.
+\end{proof}
+
 \section{Classes of unitary rings: summary}
 
 We have studied several classes of unitary rings and the implications
