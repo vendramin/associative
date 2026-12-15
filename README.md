@@ -11,6 +11,19 @@ at Vrije Universiteit Brussel.
 
 [Here](https://github.com/vendramin/associative/blob/main/notes.pdf) is the PDF. [Here](https://github.com/vendramin/associative/blob/main/dyslexic.pdf) is a dyslexic-friendly version. 
 
+## Citing
+
+If you want to cite these notes, you may use the following entry:
+```
+@misc{vendraminAA,
+    author       = {Vendramin, Leandro},
+    title        = {Associative algebra},
+    note         = {Lecture notes, Vrije Universiteit Brussel},
+    year         = {2026},
+    howpublished = {\url{https://github.com/vendramin/associative}},
+    doi          = {10.5281/zenodo.8289844},
+}
+```
 ## Compiling 
 
 - **`make`** — builds notes.pdf and dyslexic.pdf
