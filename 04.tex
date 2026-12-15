@@ -89,7 +89,7 @@ Direct products and direct sums of rings are all examples of subdirect products 
 
 \begin{example}
     Let $R$ be a ring,  
-    $\{I_j:j\}$ be a collection of ideals of $R$ and
+    $\{I_i:i\}$ be a collection of ideals of $R$ and
     \[
     f\colon R\to \prod_i R/I_i,
     \quad
@@ -943,14 +943,14 @@ $x=0$ or $y=0$. Each domain is trivially a prime ring.
 \index{Ring!reduced}
 Rings with no non-zero nilpotent elements are called \emph{reduced}.
 
-\index{Andrunakievich--Ryabukhin theorem}
+\index{Andrunakievič--Ryabukhin theorem}
 \index{Ring!reduced}
 \index{Subdirect product}
 \smallskip 
 \project
 A non-zero ring is reduced if and only if it is isomorphic
 to a subdirect product of domains. Study this theorem
-of Andrunakievich and Ryabukhin and compare it with
+of Andrunakievič and Ryabukhin and compare it with
 Theorem~\ref{thm:subdirecto};
 see \cite[Theorem~3.20.5]{MR2015465}.
 
@@ -1128,7 +1128,7 @@ We studied minimal left ideals of rings before (see Definition~\ref{def:minimal_
 
 We now prove the Artin--Wedderburn theorem. We will assume that our ring
 is a unitary left artinian ring. One could prove the 
-theorem for arbitrary rings --see for example \cite{MR600654}--  
+theorem for arbitrary rings ---see for example \cite{MR600654}---  
 but when dealing with unitary rings, the proof 
 is simpler. We will prove
 that left artinian semiprimitive unitary rings
@@ -1262,7 +1262,7 @@ Now we are ready to prove the theorem.
     \]
     
     Since $I_1+( I_2\cdots I_k) = R$, 
-    there exists $x_1\in \prod_{j=2}^kI_j$ such that $1\in x_1+I_1$. Note that
+    there exists $x_1\in I_2\cdots I_k$ such that $1\in x_1+I_1$. Note that
     \[
     x_1\in (1+I_1)\cap (I_2\cdots I_k)\subseteq I_j
     \]
@@ -1272,7 +1272,7 @@ Now we are ready to prove the theorem.
     \varphi(x_1)=(x_1+I_1,x_1+I_2,\dots,x_1+I_k)=(x_1+I_1,I_2,\dots, I_k)=(1+I_1,I_2,\dots, I_k).
     \]
     Similarly,
-    //there exist $x_2\in 1+I_2,\dots, x_k\in 1+I_k$ such that 
+    there exist $x_2\in 1+I_2,\dots, x_k\in 1+I_k$ such that 
     \begin{align*}
     \varphi(x_2)&=(I_1,1+I_2,\dots,I_k),\\
     &\vdots\\
@@ -1478,7 +1478,7 @@ Both these column spaces are indeed minimal left ideals of $M_2(\R)$.
     
     Conversely, if $R$ is left artinian and $J(R)=\{0\}$, then
     $R\simeq M_{n_1}(D_1)\times\cdots\times M_{n_k}(D_k)$ 
-    for division rings $D_1,\dots,D_k$, this is the 
+    for division rings $D_1,\dots,D_k$; this is the 
     Artin--Wedderburn theorem. 
     Since each $M_{n_j}(D_j)$ 
     is semisimple, it follows that $R$ is semisimple. 
