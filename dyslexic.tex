@@ -1,5 +1,28 @@
 \documentclass[12pt,oneside]{amsproc}
 \usepackage{mynotes}
+\makeindex
+\usetikzlibrary{arrows.meta}
+
+\tikzset{
+  block/.style={
+    draw=black!55, thick, rounded corners=3pt,
+    fill=blue!4, minimum height=11mm, text width=28mm,
+    align=center, font=\small
+  },
+  imp/.style={
+    -{Stealth[length=2.4mm,round]}, thick, draw=black!65,
+    shorten >=1pt, shorten <=1pt
+  },
+  equiv/.style={
+    imp,
+    {Stealth[length=2.4mm,round]}-{Stealth[length=2.4mm,round]}
+  },
+  cond/.style={imp,dashed},
+  lab/.style={
+    font=\scriptsize, inner sep=1.5pt, fill=white,
+    text=black!75, align=center
+  }
+}
 
 \makeatletter
 % Define a label that attaches custom text
@@ -18,13 +41,15 @@
 \usepackage{fontspec}
 \setmainfont{Arial}
 \usepackage{sfmath}
-\renewcommand{\familydefault}{\sfdefault}
+%\renewcommand{\familydefault}{\sfdefault}
 \usepackage{setspace}
 \onehalfspacing
 \usepackage{ragged2e}
 \RaggedRight
 \thickmuskip=6mu plus 3mu
 \medmuskip=5mu plus 2mu minus 1mu
+
+
 
 \renewcommand{\course}{Associative algebra}
 
@@ -67,7 +92,7 @@ Data Science.
 \part{Semisimple finite-dimensional algebras}
 
 In this first part, we study semisimple finite-dimensional algebras. Our aim is
-to prove the celebrated Artin-Wedderburn theorem.
+to prove the celebrated Artin--Wedderburn theorem.
 
 \input{01}
 
@@ -82,19 +107,23 @@ to prove the celebrated Artin-Wedderburn theorem.
 
 \part{Group algebras}
 \input{05}
-\input{07}
 
-\part{Some nice theorems}
-\input{06}
+%\part{Orderable groups}
+%\input{07}
 
-\newpage
-\section*{List of projects}
-\small
+%\part{Commutativity theorems and division algebras}
+%\input{06}
+\addtocontents{toc}{\bigskip}
+
+% \newpage
+% \section*{List of projects}
+% \small
 
 %\customref{pro:2connel}\hfill\pageref{pro:2connel}
 %\customref{pro:2connel}\hfill\pageref{pro:2connel}
 
 %\projectlist
+
 
 %\input{solutions}
 \newpage 
