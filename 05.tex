@@ -96,9 +96,93 @@ to Kaplansky's unit conjecture; see \cite{MR4334981}.
 
 \begin{bonus}
 \label{bonus:reduced+semiprimitive}
+  Let $G$ be a group such that $|G|>2$. 
 	Prove that if $K[G]$ has only trivial units, then it is
 	reduced and semiprimitive.
 \end{bonus}
+
+% \begin{proof}
+%     We first prove that $J(K[G])=\{0\}$.
+%     Suppose that there exists
+%     $\alpha\in J(K[G])\setminus\{0\}$.
+%     By Exercise~\ref{xca:Jcon1}, the element
+%     $1+\alpha$ is invertible. Thus
+%     $1+\alpha=\lambda g$ for some
+%     $\lambda\in K\setminus\{0\}$ and $g\in G$.
+%     Note that $g\ne1$, since otherwise $\alpha$
+%     would be a non-zero scalar and hence invertible.
+
+%     Since $|G|>2$, there exists
+%     $h\in G\setminus\{1,g^{-1}\}$.
+%     As $\alpha\in J(K[G])$, the element
+%     $$
+%         1+h\alpha=1-h+\lambda hg
+%     $$
+%     is invertible. This is a contradiction, as
+%     $1,h,hg$ are pairwise distinct and hence
+%     $1+h\alpha$ is a non-trivial unit.
+
+%     We now prove that $K[G]$ is reduced.
+%     Let
+%     $$
+%         \tau\colon K[G]\to K,\quad
+%         \sum_{g\in G}\lambda_gg\mapsto\lambda_1.
+%     $$
+%     If $\alpha=\sum_{g\in G}\lambda_gg$ and
+%     $\beta=\sum_{g\in G}\mu_gg$, then
+%     $$
+%         \tau(\alpha\beta)
+%         =\sum_{g\in G}\lambda_g\mu_{g^{-1}}
+%         =\tau(\beta\alpha).
+%     $$
+
+%     Assume that $\alpha^2=0$ and let $\beta\in K[G]$.
+%     Since
+%     $$
+%         (\alpha\beta\alpha)^2
+%         =\alpha\beta\alpha^2\beta\alpha=0,
+%     $$
+%     the element $1+\alpha\beta\alpha$ is invertible,
+%     with inverse $1-\alpha\beta\alpha$.
+%     Moreover,
+%     $$
+%         \tau(\alpha\beta\alpha)
+%         =\tau(\beta\alpha^2)=0.
+%     $$
+%     Thus the coefficient of $1$ in the unit
+%     $1+\alpha\beta\alpha$ is one. Since every unit
+%     is trivial, it follows that
+%     $1+\alpha\beta\alpha=1$.
+%     Therefore $\alpha\beta\alpha=0$ for all
+%     $\beta\in K[G]$.
+
+%     Hence $I=K[G]\alpha$ is a left ideal such that
+%     $I^2=\{0\}$. By Proposition~\ref{pro:nilJ},
+%     $I\subseteq J(K[G])=\{0\}$.
+%     In particular, $\alpha=0$.
+
+%     Finally, if $K[G]$ contained a non-zero
+%     nilpotent element, its last non-zero power
+%     would be a non-zero element of square zero,
+%     a contradiction.
+% \end{proof}
+
+For Exercise~\ref{bonus:reduced+semiprimitive}, 
+one should first prove that $J(K[G])=\{0\}$; see~\cite[Theorem~2.2]{zbMATH08169525}. 
+To prove that $K[G]$ is reduced, let $\tau(\alpha)$
+denote the coefficient of $1$ in $\alpha$.
+Then $\tau(\alpha\beta)=\tau(\beta\alpha)$ for all $\alpha,\beta\in K[G]$. 
+If $\alpha^2=0$, consider the units
+$1+\alpha\beta\alpha$.
+
+An easy variant of Exercise~\ref{bonus:reduced+semiprimitive}
+goes as follows: 
+replace $|G|>2$ by $|K|>2$. 
+
+% Easy: Let $G$ be a field with $|K|>2$ and $G$ be a group. 
+% Prove that if $K[G]$
+%    has only trivial units, then it is reduced
+%    and semiprimitive.
 
 % \begin{sol}{bonus:reduced+semiprimitive}
 %     Let $K$ be a field and $G$ a torsion-free group.
@@ -715,6 +799,17 @@ every nil left ideal, the following consequence of the theorem follows immediate
     Then $K[G]$ does not contain non-zero nil left ideals. 
 \end{corollary}
 
+\project
+\index{Group!residually finite}
+\index{Group ring!integral}
+\index{Jacobson radical!of a group ring}
+A group $G$ is said to be \emph{residually finite}
+if for every $g\in G\setminus\{1\}$ there exists
+a homomorphism $f\colon G\to H$ to a finite group
+$H$ such that $f(g)\ne 1$.
+A theorem of Johnson states that if $G$ is residually finite, then
+$J(\Z[G])=\{0\}$. See
+\cite[Section~4]{zbMATH08169525}.
 
 
 % \begin{proof}
